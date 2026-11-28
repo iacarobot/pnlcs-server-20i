@@ -1,0 +1,9 @@
+{
+    "name": "twentyi",
+    "type": "server",
+    "class": "Modules\\Servers\\TwentyI\\TwentyIModule",
+    "version": "1.0.0",
+    "display_name": "20i",
+    "description": "20i reseller hosting: provisioning, suspend/unsuspend, package changes, usage and StackCP single sign-on",
+    "author": { "name": "Armando Iaccarino" }
+}
